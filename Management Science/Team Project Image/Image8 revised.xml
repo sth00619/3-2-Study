@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1000" height="700" xmlns="http://www.w3.org/2000/svg">
+  <!-- Title -->
+  <text x="500" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">
+    Implementation Roadmap: From Setup to Deployment
+  </text>
+  
+  <!-- Timeline base line -->
+  <line x1="100" y1="120" x2="900" y2="120" stroke="#424242" stroke-width="4"/>
+  
+  <!-- Timeline markers -->
+  <circle cx="100" cy="120" r="8" fill="#1976D2" stroke="#0D47A1" stroke-width="2"/>
+  <circle cx="300" cy="120" r="8" fill="#1976D2" stroke="#0D47A1" stroke-width="2"/>
+  <circle cx="500" cy="120" r="8" fill="#1976D2" stroke="#0D47A1" stroke-width="2"/>
+  <circle cx="700" cy="120" r="8" fill="#1976D2" stroke="#0D47A1" stroke-width="2"/>
+  <circle cx="900" cy="120" r="8" fill="#2E7D32" stroke="#1B5E20" stroke-width="3"/>
+  
+  <!-- Time labels below timeline -->
+  <text x="100" y="145" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle">Start</text>
+  <text x="300" y="145" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle">2 weeks</text>
+  <text x="500" y="145" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle">4-5 weeks</text>
+  <text x="700" y="145" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle">6-7 weeks</text>
+  <text x="900" y="145" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#2E7D32">Deployment</text>
+  
+  <!-- Phase 1: Data Collection -->
+  <rect x="70" y="170" width="200" height="160" fill="#E3F2FD" stroke="#1976D2" stroke-width="3" rx="8"/>
+  <rect x="80" y="160" width="180" height="30" fill="#1976D2" stroke="#0D47A1" stroke-width="2" rx="5"/>
+  <text x="170" y="182" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Phase 1: Data Collection</text>
+  
+  <text x="80" y="210" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Duration: 1-2 weeks</text>
+  
+  <text x="85" y="230" font-family="Arial, sans-serif" font-size="10">Activities:</text>
+  <text x="90" y="245" font-family="Arial, sans-serif" font-size="9">- Gather course schedules</text>
+  <text x="90" y="258" font-family="Arial, sans-serif" font-size="9">- Collect classroom data</text>
+  <text x="90" y="271" font-family="Arial, sans-serif" font-size="9">- Document enrollment</text>
+  <text x="90" y="284" font-family="Arial, sans-serif" font-size="9">- Format data (CSV/Excel)</text>
+  
+  <text x="85" y="305" font-family="Arial, sans-serif" font-size="10" font-weight="bold">Deliverable:</text>
+  <text x="90" y="320" font-family="Arial, sans-serif" font-size="9" fill="#1976D2">Clean dataset ready</text>
+  
+  <!-- Phase 2: Model Development -->
+  <rect x="270" y="170" width="200" height="160" fill="#FFF9C4" stroke="#F57F17" stroke-width="3" rx="8"/>
+  <rect x="280" y="160" width="180" height="30" fill="#F57F17" stroke="#E65100" stroke-width="2" rx="5"/>
+  <text x="370" y="182" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Phase 2: Development</text>
+  
+  <text x="280" y="210" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Duration: 2-3 weeks</text>
+  
+  <text x="285" y="230" font-family="Arial, sans-serif" font-size="10">Activities:</text>
+  <text x="290" y="245" font-family="Arial, sans-serif" font-size="9">- Install Python and Gurobi</text>
+  <text x="290" y="258" font-family="Arial, sans-serif" font-size="9">- Adapt math model</text>
+  <text x="290" y="271" font-family="Arial, sans-serif" font-size="9">- Write Python code</text>
+  <text x="290" y="284" font-family="Arial, sans-serif" font-size="9">- Build visualization</text>
+  
+  <text x="285" y="305" font-family="Arial, sans-serif" font-size="10" font-weight="bold">Deliverable:</text>
+  <text x="290" y="320" font-family="Arial, sans-serif" font-size="9" fill="#F57F17">Working ILP model</text>
+  
+  <!-- Phase 3: Testing -->
+  <rect x="470" y="170" width="200" height="160" fill="#FFCCBC" stroke="#D84315" stroke-width="3" rx="8"/>
+  <rect x="480" y="160" width="180" height="30" fill="#D84315" stroke="#BF360C" stroke-width="2" rx="5"/>
+  <text x="570" y="182" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Phase 3: Testing</text>
+  
+  <text x="480" y="210" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Duration: 1-2 weeks</text>
+  
+  <text x="485" y="230" font-family="Arial, sans-serif" font-size="10">Activities:</text>
+  <text x="490" y="245" font-family="Arial, sans-serif" font-size="9">- Small test (10-20 courses)</text>
+  <text x="490" y="258" font-family="Arial, sans-serif" font-size="9">- Medium test (50-100)</text>
+  <text x="490" y="271" font-family="Arial, sans-serif" font-size="9">- Full-scale validation</text>
+  <text x="490" y="284" font-family="Arial, sans-serif" font-size="9">- Gather feedback</text>
+  
+  <text x="485" y="305" font-family="Arial, sans-serif" font-size="10" font-weight="bold">Deliverable:</text>
+  <text x="490" y="320" font-family="Arial, sans-serif" font-size="9" fill="#D84315">Validated solution</text>
+  
+  <!-- Phase 4: Deployment -->
+  <rect x="670" y="170" width="200" height="160" fill="#C8E6C9" stroke="#2E7D32" stroke-width="3" rx="8"/>
+  <rect x="680" y="160" width="180" height="30" fill="#2E7D32" stroke="#1B5E20" stroke-width="2" rx="5"/>
+  <text x="770" y="182" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Phase 4: Deployment</text>
+  
+  <text x="680" y="210" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Duration: Ongoing</text>
+  
+  <text x="685" y="230" font-family="Arial, sans-serif" font-size="10">Activities:</text>
+  <text x="690" y="245" font-family="Arial, sans-serif" font-size="9">- Run for first semester</text>
+  <text x="690" y="258" font-family="Arial, sans-serif" font-size="9">- Allow adjustments</text>
+  <text x="690" y="271" font-family="Arial, sans-serif" font-size="9">- Refine based on use</text>
+  <text x="690" y="284" font-family="Arial, sans-serif" font-size="9">- Document changes</text>
+  
+  <text x="685" y="305" font-family="Arial, sans-serif" font-size="10" font-weight="bold">Deliverable:</text>
+  <text x="690" y="320" font-family="Arial, sans-serif" font-size="9" fill="#2E7D32">Production system</text>
+  
+  <!-- Resource Requirements Section -->
+  <rect x="100" y="360" width="800" height="140" fill="#F5F5F5" stroke="#616161" stroke-width="2" rx="8"/>
+  <text x="500" y="390" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle">Resource Requirements</text>
+  
+  <!-- Grid layout for resources -->
+  <rect x="120" y="410" width="180" height="70" fill="#E3F2FD" stroke="#1976D2" stroke-width="1" rx="5"/>
+  <text x="210" y="430" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle">Personnel</text>
+  <text x="130" y="450" font-family="Arial, sans-serif" font-size="9">- 1 OR specialist or</text>
+  <text x="130" y="463" font-family="Arial, sans-serif" font-size="9">- 1 trained staff member</text>
+  <text x="130" y="476" font-family="Arial, sans-serif" font-size="9">- Part-time involvement</text>
+  
+  <rect x="320" y="410" width="180" height="70" fill="#FFF9C4" stroke="#F57F17" stroke-width="1" rx="5"/>
+  <text x="410" y="430" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle">Software</text>
+  <text x="330" y="450" font-family="Arial, sans-serif" font-size="9">- Python 3.8+ (Free)</text>
+  <text x="330" y="463" font-family="Arial, sans-serif" font-size="9">- Gurobi (Academic license)</text>
+  <text x="330" y="476" font-family="Arial, sans-serif" font-size="9">- Total cost: $0</text>
+  
+  <rect x="520" y="410" width="180" height="70" fill="#FFCCBC" stroke="#D84315" stroke-width="1" rx="5"/>
+  <text x="610" y="430" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle">Hardware</text>
+  <text x="530" y="450" font-family="Arial, sans-serif" font-size="9">- Standard server</text>
+  <text x="530" y="463" font-family="Arial, sans-serif" font-size="9">- 24 GB RAM (recommended)</text>
+  <text x="530" y="476" font-family="Arial, sans-serif" font-size="9">- Multi-core processor</text>
+  
+  <rect x="720" y="410" width="160" height="70" fill="#C8E6C9" stroke="#2E7D32" stroke-width="1" rx="5"/>
+  <text x="800" y="430" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle">Time</text>
+  <text x="730" y="450" font-family="Arial, sans-serif" font-size="9">- Setup: 4-7 weeks</text>
+  <text x="730" y="463" font-family="Arial, sans-serif" font-size="9">- Per semester: 1-2 hrs</text>
+  <text x="730" y="476" font-family="Arial, sans-serif" font-size="9">- Solve time: ~7 min</text>
+  
+  <!-- ROI Section -->
+  <rect x="100" y="520" width="800" height="140" fill="#E8F5E9" stroke="#2E7D32" stroke-width="3" rx="8"/>
+  <text x="500" y="550" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#2E7D32">Expected Return on Investment</text>
+  
+  <text x="120" y="580" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Time Savings:</text>
+  <text x="130" y="598" font-family="Arial, sans-serif" font-size="11">90-95% reduction in scheduling time</text>
+  
+  <text x="120" y="620" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Quality Improvement:</text>
+  <text x="130" y="638" font-family="Arial, sans-serif" font-size="11">Zero conflicts, optimal resource utilization, error-free from day one</text>
+  
+  <text x="500" y="580" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Cost Savings:</text>
+  <text x="510" y="598" font-family="Arial, sans-serif" font-size="11">Enables enrollment growth without new infrastructure</text>
+  
+  <text x="500" y="620" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Flexibility:</text>
+  <text x="510" y="638" font-family="Arial, sans-serif" font-size="11">Rapid scenario evaluation, easy adjustments for changes</text>
+</svg>

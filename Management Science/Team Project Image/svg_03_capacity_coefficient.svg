@@ -1,0 +1,81 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <text x="400" y="25" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Capacity Coefficient μ(g,s) = |g| / |s|</text>
+  <text x="400" y="45" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">(Group Capacity / Classroom Capacity)</text>
+  
+  <g><text x="100" y="90" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Perfect Fit: μ = 1.0</text>
+  <rect x="50" y="100" width="200" height="80" fill="#E3F2FD" stroke="#1976D2" stroke-width="2"/>
+  <text x="150" y="125" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Group: 30 Students</text>
+  <circle cx="80" cy="150" r="8" fill="#1976D2"/><circle cx="100" cy="150" r="8" fill="#1976D2"/><circle cx="120" cy="150" r="8" fill="#1976D2"/>
+  <circle cx="140" cy="150" r="8" fill="#1976D2"/><circle cx="160" cy="150" r="8" fill="#1976D2"/>
+  <text x="190" y="155" font-family="Arial, sans-serif" font-size="11">... (30 total)</text>
+  <rect x="50" y="200" width="200" height="80" fill="#C8E6C9" stroke="#388E3C" stroke-width="2"/>
+  <text x="150" y="225" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Classroom: 30 Seats</text>
+  <rect x="70" y="240" width="15" height="15" fill="#388E3C" stroke="black" stroke-width="1"/>
+  <rect x="90" y="240" width="15" height="15" fill="#388E3C" stroke="black" stroke-width="1"/>
+  <rect x="110" y="240" width="15" height="15" fill="#388E3C" stroke="black" stroke-width="1"/>
+  <rect x="130" y="240" width="15" height="15" fill="#388E3C" stroke="black" stroke-width="1"/>
+  <rect x="150" y="240" width="15" height="15" fill="#388E3C" stroke="black" stroke-width="1"/>
+  <text x="180" y="253" font-family="Arial, sans-serif" font-size="11">... (30 total)</text>
+  <text x="150" y="310" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">μ = 30/30 = 1.0</text>
+  <text x="150" y="330" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#2E7D32">✓ Excellent! No wasted space</text></g>
+  
+  <g><text x="400" y="90" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Good Fit: μ = 0.67</text>
+  <rect x="300" y="100" width="200" height="80" fill="#E3F2FD" stroke="#1976D2" stroke-width="2"/>
+  <text x="400" y="125" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Group: 30 Students</text>
+  <circle cx="330" cy="150" r="8" fill="#1976D2"/><circle cx="350" cy="150" r="8" fill="#1976D2"/><circle cx="370" cy="150" r="8" fill="#1976D2"/>
+  <text x="440" y="155" font-family="Arial, sans-serif" font-size="11">... (30 total)</text>
+  <rect x="300" y="200" width="200" height="80" fill="#FFF9C4" stroke="#F57F17" stroke-width="2"/>
+  <text x="400" y="225" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Classroom: 45 Seats</text>
+  <rect x="320" y="240" width="15" height="15" fill="#388E3C" stroke="black" stroke-width="1"/>
+  <rect x="340" y="240" width="15" height="15" fill="#388E3C" stroke="black" stroke-width="1"/>
+  <rect x="360" y="240" width="15" height="15" fill="#388E3C" stroke="black" stroke-width="1"/>
+  <rect x="380" y="240" width="15" height="15" fill="#FFECB3" stroke="black" stroke-width="1" stroke-dasharray="2,2"/>
+  <rect x="400" y="240" width="15" height="15" fill="#FFECB3" stroke="black" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="430" y="253" font-family="Arial, sans-serif" font-size="11">(15 empty)</text>
+  <text x="400" y="310" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">μ = 30/45 = 0.67</text>
+  <text x="400" y="330" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#F57F17">✓ Acceptable - some slack</text></g>
+  
+  <g><text x="100" y="380" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Poor Fit: μ = 0.30</text>
+  <rect x="50" y="390" width="200" height="80" fill="#E3F2FD" stroke="#1976D2" stroke-width="2"/>
+  <text x="150" y="415" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Group: 30 Students</text>
+  <circle cx="80" cy="440" r="8" fill="#1976D2"/><circle cx="100" cy="440" r="8" fill="#1976D2"/>
+  <text x="190" y="445" font-family="Arial, sans-serif" font-size="11">... (30 total)</text>
+  <rect x="50" y="490" width="200" height="80" fill="#FFCDD2" stroke="#C62828" stroke-width="2"/>
+  <text x="150" y="515" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Classroom: 100 Seats</text>
+  <rect x="70" y="530" width="12" height="12" fill="#388E3C" stroke="black" stroke-width="1"/>
+  <rect x="85" y="530" width="12" height="12" fill="#388E3C" stroke="black" stroke-width="1"/>
+  <rect x="100" y="530" width="12" height="12" fill="#388E3C" stroke="black" stroke-width="1"/>
+  <rect x="115" y="530" width="12" height="12" fill="#FFEBEE" stroke="black" stroke-width="1" stroke-dasharray="2,2"/>
+  <rect x="130" y="530" width="12" height="12" fill="#FFEBEE" stroke="black" stroke-width="1" stroke-dasharray="2,2"/>
+  <rect x="145" y="530" width="12" height="12" fill="#FFEBEE" stroke="black" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="200" y="542" font-family="Arial, sans-serif" font-size="11">(70 empty!)</text>
+  <text x="150" y="585" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">μ = 30/100 = 0.30</text>
+  <text x="150" y="605" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#C62828">✗ Wasteful - avoid if possible</text></g>
+  
+  <g><text x="400" y="380" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Infeasible: μ = 1.5</text>
+  <rect x="300" y="390" width="200" height="80" fill="#E3F2FD" stroke="#1976D2" stroke-width="2"/>
+  <text x="400" y="415" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Group: 45 Students</text>
+  <circle cx="330" cy="440" r="8" fill="#1976D2"/><circle cx="350" cy="440" r="8" fill="#1976D2"/><circle cx="370" cy="440" r="8" fill="#1976D2"/>
+  <text x="455" y="445" font-family="Arial, sans-serif" font-size="11">... (45!)</text>
+  <rect x="300" y="490" width="200" height="80" fill="#FFEBEE" stroke="#C62828" stroke-width="3"/>
+  <text x="400" y="515" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Classroom: 30 Seats</text>
+  <rect x="320" y="530" width="12" height="12" fill="#C62828" stroke="black" stroke-width="1"/>
+  <rect x="335" y="530" width="12" height="12" fill="#C62828" stroke="black" stroke-width="1"/>
+  <rect x="350" y="530" width="12" height="12" fill="#C62828" stroke="black" stroke-width="1"/>
+  <circle cx="390" cy="536" r="6" fill="#D32F2F"/><circle cx="405" cy="536" r="6" fill="#D32F2F"/>
+  <text x="425" y="542" font-family="Arial, sans-serif" font-size="11" fill="#C62828">(15 standing!)</text>
+  <text x="400" y="585" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">μ = 45/30 = 1.5</text>
+  <text x="400" y="605" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#C62828">✗✗ IMPOSSIBLE - Violates capacity</text></g>
+  
+  <rect x="550" y="390" width="230" height="200" fill="#F5F5F5" stroke="#424242" stroke-width="2"/>
+  <text x="665" y="410" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">Objective Function Goal:</text>
+  <text x="665" y="430" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Minimize: Σ μ(g,s)</text>
+  <text x="560" y="455" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Interpretation:</text>
+  <text x="560" y="475" font-family="Arial, sans-serif" font-size="10">• μ close to 1: Best fit</text>
+  <text x="560" y="495" font-family="Arial, sans-serif" font-size="10">• μ 0.5-0.8: Good</text>
+  <text x="560" y="515" font-family="Arial, sans-serif" font-size="10">• μ below 0.5: Wasteful</text>
+  <text x="560" y="535" font-family="Arial, sans-serif" font-size="10">• μ > 1: Impossible</text>
+  <text x="560" y="560" font-family="Arial, sans-serif" font-size="10" font-weight="bold">Why minimize sum?</text>
+  <text x="560" y="575" font-family="Arial, sans-serif" font-size="9">→ Assigns to right-sized rooms</text>
+  <text x="560" y="588" font-family="Arial, sans-serif" font-size="9">→ Minimizes wasted space</text>
+</svg>

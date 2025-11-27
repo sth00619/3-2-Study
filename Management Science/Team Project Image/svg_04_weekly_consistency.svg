@@ -1,0 +1,74 @@
+<svg width="800" height="400" xmlns="http://www.w3.org/2000/svg">
+  <text x="400" y="25" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Weekly Consistency Constraint</text>
+  <text x="400" y="45" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">y^(s,k)_(g,c) = y^(s,k')_(g,c) for all day pairs (k, k')</text>
+  
+  <text x="100" y="85" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2E7D32">✓ Valid: Same Classroom All Week</text>
+  
+  <text x="80" y="110" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Mon</text>
+  <text x="180" y="110" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Tue</text>
+  <text x="280" y="110" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Wed</text>
+  <text x="380" y="110" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Thu</text>
+  <text x="480" y="110" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Fri</text>
+  
+  <rect x="50" y="120" width="80" height="50" fill="#4CAF50" stroke="#2E7D32" stroke-width="2"/>
+  <text x="90" y="140" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">Calculus</text>
+  <text x="90" y="155" font-family="Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">Room A</text>
+  <text x="90" y="165" font-family="Arial, sans-serif" font-size="8" fill="white" text-anchor="middle">9:00-11:00</text>
+  
+  <rect x="150" y="120" width="80" height="50" fill="#E8F5E9" stroke="#C8E6C9" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="190" y="148" font-family="Arial, sans-serif" font-size="9" fill="#757575" text-anchor="middle" font-style="italic">No class</text>
+  
+  <rect x="250" y="120" width="80" height="50" fill="#4CAF50" stroke="#2E7D32" stroke-width="2"/>
+  <text x="290" y="140" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">Calculus</text>
+  <text x="290" y="155" font-family="Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">Room A</text>
+  <text x="290" y="165" font-family="Arial, sans-serif" font-size="8" fill="white" text-anchor="middle">9:00-11:00</text>
+  
+  <rect x="350" y="120" width="80" height="50" fill="#E8F5E9" stroke="#C8E6C9" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="390" y="148" font-family="Arial, sans-serif" font-size="9" fill="#757575" text-anchor="middle" font-style="italic">No class</text>
+  
+  <rect x="450" y="120" width="80" height="50" fill="#4CAF50" stroke="#2E7D32" stroke-width="2"/>
+  <text x="490" y="140" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">Calculus</text>
+  <text x="490" y="155" font-family="Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">Room A</text>
+  <text x="490" y="165" font-family="Arial, sans-serif" font-size="8" fill="white" text-anchor="middle">9:00-11:00</text>
+  
+  <text x="90" y="190" font-family="Arial, sans-serif" font-size="20" fill="#2E7D32" text-anchor="middle">✓</text>
+  <text x="290" y="190" font-family="Arial, sans-serif" font-size="20" fill="#2E7D32" text-anchor="middle">✓</text>
+  <text x="490" y="190" font-family="Arial, sans-serif" font-size="20" fill="#2E7D32" text-anchor="middle">✓</text>
+  
+  <text x="50" y="215" font-family="Arial, sans-serif" font-size="11" fill="#2E7D32">All Calculus sessions in Room A → Constraint satisfied</text>
+  
+  <text x="100" y="260" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#C62828">✗ Invalid: Different Classrooms</text>
+  
+  <text x="80" y="285" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Mon</text>
+  <text x="180" y="285" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Tue</text>
+  <text x="280" y="285" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Wed</text>
+  <text x="380" y="285" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Thu</text>
+  <text x="480" y="285" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Fri</text>
+  
+  <rect x="50" y="295" width="80" height="50" fill="#2196F3" stroke="#1565C0" stroke-width="2"/>
+  <text x="90" y="315" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">Physics</text>
+  <text x="90" y="330" font-family="Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">Room B</text>
+  
+  <rect x="150" y="295" width="80" height="50" fill="#E3F2FD" stroke="#BBDEFB" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="190" y="323" font-family="Arial, sans-serif" font-size="9" fill="#757575" text-anchor="middle" font-style="italic">No class</text>
+  
+  <rect x="250" y="295" width="80" height="50" fill="#FF9800" stroke="#E65100" stroke-width="2"/>
+  <text x="290" y="315" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">Physics</text>
+  <text x="290" y="330" font-family="Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">Room C</text>
+  
+  <rect x="350" y="295" width="80" height="50" fill="#E3F2FD" stroke="#BBDEFB" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="390" y="323" font-family="Arial, sans-serif" font-size="9" fill="#757575" text-anchor="middle" font-style="italic">No class</text>
+  
+  <rect x="450" y="295" width="80" height="50" fill="#9C27B0" stroke="#4A148C" stroke-width="2"/>
+  <text x="490" y="315" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">Physics</text>
+  <text x="490" y="330" font-family="Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">Room D</text>
+  
+  <text x="90" y="365" font-family="Arial, sans-serif" font-size="20" fill="#C62828" text-anchor="middle">✗</text>
+  <text x="290" y="365" font-family="Arial, sans-serif" font-size="20" fill="#C62828" text-anchor="middle">✗</text>
+  <text x="490" y="365" font-family="Arial, sans-serif" font-size="20" fill="#C62828" text-anchor="middle">✗</text>
+  
+  <path d="M 130 320 Q 170 310 210 320" stroke="#C62828" stroke-width="2" fill="none" stroke-dasharray="5,3"/>
+  <path d="M 330 320 Q 390 310 450 320" stroke="#C62828" stroke-width="2" fill="none" stroke-dasharray="5,3"/>
+  
+  <text x="50" y="385" font-family="Arial, sans-serif" font-size="11" fill="#C62828" font-weight="bold">Physics in different rooms (B, C, D) → Constraint violated!</text>
+</svg>

@@ -1,0 +1,149 @@
+<svg width="800" height="500" xmlns="http://www.w3.org/2000/svg">
+  <!-- Title -->
+  <text x="400" y="25" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">
+    No Overlapping Constraint
+  </text>
+  
+  <!-- Classroom S1 - Valid Schedule -->
+  <text x="50" y="60" font-family="Arial, sans-serif" font-size="14" font-weight="bold">
+    ✓ Valid: Classroom S1 (No Conflicts)
+  </text>
+  
+  <rect x="50" y="70" width="700" height="50" fill="none" stroke="black" stroke-width="2"/>
+  <text x="25" y="100" font-family="Arial, sans-serif" font-size="12">Monday</text>
+  
+  <!-- Time markers -->
+  <line x1="50" y1="70" x2="50" y2="120" stroke="gray" stroke-width="1"/>
+  <text x="50" y="65" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">8:00</text>
+  
+  <line x1="150" y1="70" x2="150" y2="120" stroke="gray" stroke-width="1"/>
+  <text x="150" y="65" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">9:00</text>
+  
+  <line x1="250" y1="70" x2="250" y2="120" stroke="gray" stroke-width="1"/>
+  <text x="250" y="65" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">10:00</text>
+  
+  <line x1="350" y1="70" x2="350" y2="120" stroke="gray" stroke-width="1"/>
+  <text x="350" y="65" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">11:00</text>
+  
+  <line x1="450" y1="70" x2="450" y2="120" stroke="gray" stroke-width="1"/>
+  <text x="450" y="65" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">12:00</text>
+  
+  <line x1="550" y1="70" x2="550" y2="120" stroke="gray" stroke-width="1"/>
+  <text x="550" y="65" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">13:00</text>
+  
+  <line x1="650" y1="70" x2="650" y2="120" stroke="gray" stroke-width="1"/>
+  <text x="650" y="65" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">14:00</text>
+  
+  <line x1="750" y1="70" x2="750" y2="120" stroke="gray" stroke-width="1"/>
+  <text x="750" y="65" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">15:00</text>
+  
+  <!-- Valid courses - no overlap -->
+  <rect x="50" y="75" width="150" height="40" fill="#FF6B6B" stroke="#C92A2A" stroke-width="2"/>
+  <text x="125" y="100" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white" text-anchor="middle">
+    Calculus
+  </text>
+  
+  <rect x="250" y="75" width="100" height="40" fill="#51CF66" stroke="#2F9E44" stroke-width="2"/>
+  <text x="300" y="100" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white" text-anchor="middle">
+    Physics
+  </text>
+  
+  <rect x="450" y="75" width="200" height="40" fill="#74C0FC" stroke="#1971C2" stroke-width="2"/>
+  <text x="550" y="100" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white" text-anchor="middle">
+    Chemistry Lab
+  </text>
+  
+  <!-- Mathematical constraint -->
+  <text x="50" y="150" font-family="Arial, sans-serif" font-size="11" font-style="italic">
+    Constraint: Σ x(c,s,t,k) ≤ 1   for all s, t, k
+  </text>
+  <text x="50" y="165" font-family="Arial, sans-serif" font-size="10">
+    (At most one course per classroom per time period)
+  </text>
+  
+  <!-- Classroom S2 - Invalid Schedule (Conflict) -->
+  <text x="50" y="220" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#C92A2A">
+    ✗ Invalid: Classroom S2 (Conflict at 10:00-11:00)
+  </text>
+  
+  <rect x="50" y="230" width="700" height="50" fill="none" stroke="#C92A2A" stroke-width="2"/>
+  <text x="25" y="260" font-family="Arial, sans-serif" font-size="12">Monday</text>
+  
+  <!-- Time markers -->
+  <line x1="50" y1="230" x2="50" y2="280" stroke="gray" stroke-width="1"/>
+  <text x="50" y="225" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">8:00</text>
+  
+  <line x1="150" y1="230" x2="150" y2="280" stroke="gray" stroke-width="1"/>
+  <text x="150" y="225" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">9:00</text>
+  
+  <line x1="250" y1="230" x2="250" y2="280" stroke="gray" stroke-width="1"/>
+  <text x="250" y="225" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">10:00</text>
+  
+  <line x1="350" y1="230" x2="350" y2="280" stroke="gray" stroke-width="1"/>
+  <text x="350" y="225" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">11:00</text>
+  
+  <line x1="450" y1="230" x2="450" y2="280" stroke="gray" stroke-width="1"/>
+  <text x="450" y="225" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">12:00</text>
+  
+  <line x1="550" y1="230" x2="550" y2="280" stroke="gray" stroke-width="1"/>
+  <text x="550" y="225" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">13:00</text>
+  
+  <line x1="650" y1="230" x2="650" y2="280" stroke="gray" stroke-width="1"/>
+  <text x="650" y="225" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">14:00</text>
+  
+  <line x1="750" y1="230" x2="750" y2="280" stroke="gray" stroke-width="1"/>
+  <text x="750" y="225" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">15:00</text>
+  
+  <!-- Overlapping courses -->
+  <rect x="150" y="235" width="150" height="40" fill="#FF6B6B" stroke="#C92A2A" stroke-width="2" opacity="0.7"/>
+  <text x="225" y="260" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white" text-anchor="middle">
+    Biology
+  </text>
+  
+  <rect x="250" y="235" width="150" height="40" fill="#FFD93D" stroke="#F59F00" stroke-width="2" opacity="0.7"/>
+  <text x="325" y="260" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white" text-anchor="middle">
+    Economics
+  </text>
+  
+  <!-- Conflict indicator -->
+  <rect x="250" y="285" width="100" height="20" fill="#FFE3E3" stroke="#C92A2A" stroke-width="2"/>
+  <text x="300" y="299" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#C92A2A" text-anchor="middle">
+    CONFLICT!
+  </text>
+  
+  <!-- Arrows pointing to conflict -->
+  <path d="M 225 280 L 280 285" stroke="#C92A2A" stroke-width="2" fill="none" marker-end="url(#arrowred)"/>
+  <path d="M 325 280 L 320 285" stroke="#C92A2A" stroke-width="2" fill="none" marker-end="url(#arrowred)"/>
+  
+  <!-- Explanation -->
+  <text x="50" y="330" font-family="Arial, sans-serif" font-size="12" font-weight="bold">
+    Why This Constraint Matters:
+  </text>
+  <text x="50" y="350" font-family="Arial, sans-serif" font-size="11">
+    • One classroom cannot host two courses simultaneously
+  </text>
+  <text x="50" y="370" font-family="Arial, sans-serif" font-size="11">
+    • In the invalid example: Biology (9:00-11:00) and Economics (10:00-12:00) both need S2 at 10:00-11:00
+  </text>
+  <text x="50" y="390" font-family="Arial, sans-serif" font-size="11">
+    • The constraint Σ x ≤ 1 prevents this: x(Biology) + x(Economics) = 2 > 1 → VIOLATION
+  </text>
+  <text x="50" y="410" font-family="Arial, sans-serif" font-size="11">
+    • The optimizer must choose: assign one course to S2 and the other to a different classroom
+  </text>
+  
+  <!-- Solution example -->
+  <text x="50" y="440" font-family="Arial, sans-serif" font-size="12" font-weight="bold">
+    Possible Solution:
+  </text>
+  <text x="50" y="460" font-family="Arial, sans-serif" font-size="11">
+    Assign Biology to S2, assign Economics to S3 → Both constraints satisfied, no conflict
+  </text>
+  
+  <!-- Arrow marker definition -->
+  <defs>
+    <marker id="arrowred" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#C92A2A"/>
+    </marker>
+  </defs>
+</svg>

@@ -1,0 +1,136 @@
+<svg width="1000" height="600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Title -->
+  <text x="500" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">
+    Manual Process vs. ILP Model: Transformation Results
+  </text>
+  
+  <!-- BEFORE Section -->
+  <rect x="50" y="70" width="420" height="480" fill="#FFEBEE" stroke="#C62828" stroke-width="3" rx="10"/>
+  
+  <!-- BEFORE Label -->
+  <rect x="160" y="50" width="200" height="40" fill="#C62828" stroke="#8E0000" stroke-width="2" rx="5"/>
+  <text x="260" y="78" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="white">
+    BEFORE: Manual Process
+  </text>
+  
+  <!-- BEFORE Icon - Frustrated person -->
+  <circle cx="260" cy="150" r="40" fill="#FFCDD2" stroke="#C62828" stroke-width="2"/>
+  <circle cx="250" cy="145" r="5" fill="#C62828"/>
+  <circle cx="270" cy="145" r="5" fill="#C62828"/>
+  <path d="M 245 165 Q 260 155 275 165" stroke="#C62828" stroke-width="3" fill="none"/>
+  
+  <!-- Clock icon showing long time -->
+  <circle cx="260" cy="250" r="35" fill="white" stroke="#C62828" stroke-width="3"/>
+  <line x1="260" y1="250" x2="260" y2="225" stroke="#C62828" stroke-width="3"/>
+  <line x1="260" y1="250" x2="280" y2="250" stroke="#C62828" stroke-width="3"/>
+  <text x="260" y="310" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#C62828">
+    ~20 Days
+  </text>
+  
+  <!-- Problems list -->
+  <text x="80" y="350" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#C62828">
+    Problems:
+  </text>
+  
+  <text x="90" y="375" font-family="Arial, sans-serif" font-size="11">
+    ✗ Time-consuming manual work
+  </text>
+  <text x="90" y="395" font-family="Arial, sans-serif" font-size="11">
+    ✗ Frequent scheduling conflicts
+  </text>
+  <text x="90" y="415" font-family="Arial, sans-serif" font-size="11">
+    ✗ Capacity violations
+  </text>
+  <text x="90" y="435" font-family="Arial, sans-serif" font-size="11">
+    ✗ Errors found after classes start
+  </text>
+  <text x="90" y="455" font-family="Arial, sans-serif" font-size="11">
+    ✗ Difficult to make adjustments
+  </text>
+  <text x="90" y="475" font-family="Arial, sans-serif" font-size="11">
+    ✗ Suboptimal resource use
+  </text>
+  <text x="90" y="495" font-family="Arial, sans-serif" font-size="11">
+    ✗ No scalability
+  </text>
+  <text x="90" y="515" font-family="Arial, sans-serif" font-size="11">
+    ✗ High administrative burden
+  </text>
+  
+  <!-- Arrow transformation -->
+  <path d="M 480 310 L 520 310" stroke="#424242" stroke-width="4" marker-end="url(#bigarrow)"/>
+  <text x="500" y="285" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1976D2">
+    ILP Model
+  </text>
+  <text x="500" y="340" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#424242">
+    Optimization
+  </text>
+  
+  <defs>
+    <marker id="bigarrow" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto">
+      <path d="M0,0 L0,15 L15,7.5 z" fill="#424242"/>
+    </marker>
+  </defs>
+  
+  <!-- AFTER Section -->
+  <rect x="530" y="70" width="420" height="480" fill="#E8F5E9" stroke="#2E7D32" stroke-width="3" rx="10"/>
+  
+  <!-- AFTER Label -->
+  <rect x="640" y="50" width="200" height="40" fill="#2E7D32" stroke="#1B5E20" stroke-width="2" rx="5"/>
+  <text x="740" y="78" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="white">
+    AFTER: ILP Model
+  </text>
+  
+  <!-- AFTER Icon - Happy person -->
+  <circle cx="740" cy="150" r="40" fill="#C8E6C9" stroke="#2E7D32" stroke-width="2"/>
+  <circle cx="730" cy="145" r="5" fill="#2E7D32"/>
+  <circle cx="750" cy="145" r="5" fill="#2E7D32"/>
+  <path d="M 725 160 Q 740 170 755 160" stroke="#2E7D32" stroke-width="3" fill="none"/>
+  
+  <!-- Clock icon showing short time -->
+  <circle cx="740" cy="250" r="35" fill="white" stroke="#2E7D32" stroke-width="3"/>
+  <line x1="740" y1="250" x2="740" y2="225" stroke="#2E7D32" stroke-width="3"/>
+  <line x1="740" y1="250" x2="755" y2="240" stroke="#2E7D32" stroke-width="3"/>
+  <text x="740" y="310" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#2E7D32">
+    ~7 Minutes
+  </text>
+  <text x="740" y="328" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#1976D2">
+    (+1-2 days adjustments)
+  </text>
+  
+  <!-- Benefits list -->
+  <text x="560" y="350" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2E7D32">
+    Benefits:
+  </text>
+  
+  <text x="570" y="375" font-family="Arial, sans-serif" font-size="11">
+    ✓ 97% time reduction
+  </text>
+  <text x="570" y="395" font-family="Arial, sans-serif" font-size="11">
+    ✓ Zero scheduling conflicts
+  </text>
+  <text x="570" y="415" font-family="Arial, sans-serif" font-size="11">
+    ✓ No capacity violations
+  </text>
+  <text x="570" y="435" font-family="Arial, sans-serif" font-size="11">
+    ✓ Error-free from start
+  </text>
+  <text x="570" y="455" font-family="Arial, sans-serif" font-size="11">
+    ✓ Easy re-optimization
+  </text>
+  <text x="570" y="475" font-family="Arial, sans-serif" font-size="11">
+    ✓ Optimal resource utilization
+  </text>
+  <text x="570" y="495" font-family="Arial, sans-serif" font-size="11">
+    ✓ Highly scalable
+  </text>
+  <text x="570" y="515" font-family="Arial, sans-serif" font-size="11">
+    ✓ Staff freed for strategy
+  </text>
+  
+  <!-- Bottom statistics bar -->
+  <rect x="50" y="560" width="900" height="30" fill="#1976D2" stroke="#0D47A1" stroke-width="2" rx="5"/>
+  <text x="500" y="582" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="white">
+    Impact: 757 courses optimally assigned to 50 classrooms | Proven optimal solution | Enables enrollment growth
+  </text>
+</svg>
